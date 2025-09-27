@@ -8,7 +8,7 @@ import { SDKProvider } from "@patch-pilot/react-pagent"
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <SDKProvider 
-      apiKey="pp_1265d8e05d574ec3493a8d92265c48b202c8fe75ad007aee3e9f6946d565b2af"
+      apiKey="pp_2064ef05243780904ac42f4c3576748553639398ac509640e5a761642ddc7105"
       config={{
         debug: true,
         apiUrl: "http://localhost:3001",

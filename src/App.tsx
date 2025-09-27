@@ -7,6 +7,14 @@ function App() {
   const [count, setCount] = useState(0)
 
 
+  const handleClick = () => {
+    const element = document.createElement('div')
+    element.innerHTML = 'this is a test'
+    document.body.appendChild(element)
+    throw new DOMException('Error', 'SYNTAX_ERR')
+  }
+
+
   return (
     <>
       <div>
@@ -22,6 +30,7 @@ function App() {
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
         </button>
+        <button onClick={handleClick}>Click me</button>
         <p>
           Edit <code>src/App.tsx</code> and save to test HMR
         </p>
